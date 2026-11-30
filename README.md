@@ -4,8 +4,19 @@ Repositorio de trabajo para definir y validar la nueva unidad comercial de infra
 
 ## Catálogo
 
+- [direccion.html](direccion.html): panel de dirección v1.0 con matriz de madurez de ocho líneas comerciales y cuestionario CEO de 49 preguntas en ocho áreas.
 - [index.html](index.html): catálogo visual autónomo, adaptable a móviles, con checklist preventivo, cotizador local, minicatálogo de suministro y guía de levantamiento.
 - Abrir el archivo en un navegador. No requiere instalación, backend ni dependencias externas.
+
+## Iteración de dirección
+
+1. Abrir [el panel de dirección](direccion.html) desde GitHub Pages o en un navegador local.
+2. Responder las preguntas por área; se puede dejar una decisión pendiente, delegar investigación o justificar que no aplica.
+3. Descargar el JSON (o Markdown para lectura) y adjuntarlo en ChatGPT para analizar contradicciones, costos, riesgos y próximos pasos. Se admiten respuestas parciales.
+4. Validar decisiones y publicar una nueva versión del catálogo y la matriz; no se considera maduro un servicio solo por haber respondido.
+5. El panel guarda avances únicamente en el navegador e importa el JSON para continuar. No transmite respuestas ni las publica en GitHub.
+
+No subir exportaciones privadas al repositorio público. La revisión fiscal, contractual y de protección de datos debe completarse con los especialistas correspondientes antes de la comercialización definitiva.
 
 ## Líneas comerciales
 
